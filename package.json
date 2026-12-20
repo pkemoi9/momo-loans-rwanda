@@ -2,34 +2,19 @@
   "name": "momo-loans-rwanda",
   "version": "1.0.0",
   "private": true,
-  "type": "module",
+  "description": "MoMo Loans Rwanda — Digital loan origination system with MTN MoMo verification, EN/RW localization, admin dashboard, and Telegram review hub.",
+  "main": "server.js",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
     "start": "node server.js",
-    "typecheck": "tsc --noEmit --pretty false"
+    "dev": "node --watch server.js"
   },
   "dependencies": {
-    "@supabase/supabase-js": "^2.49.0",
-    "@tanstack/react-query": "^5.66.0",
-    "@tanstack/react-router": "^1.170.1",
-    "@tanstack/react-start": "^1.170.1",
-    "lucide-react": "^0.475.0",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0",
-    "sonner": "^2.0.1",
+    "@supabase/supabase-js": "^2.49.1",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
     "zod": "^3.24.2"
   },
-  "devDependencies": {
-    "@tailwindcss/vite": "^4.2.2",
-    "@types/node": "^22.13.5",
-    "@types/react": "^19.0.8",
-    "@types/react-dom": "^19.0.4",
-    "tailwindcss": "^4.2.2",
-    "typescript": "^5.7.3",
-    "vite": "^8.0.0"
-  },
   "engines": {
-    "node": ">=20.19.0"
+    "node": ">=18.0.0"
   }
 }
